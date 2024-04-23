@@ -12,6 +12,7 @@
 
 ![](https://github.com/dborozdin/maintenanceTrainer/blob/main/app_demo1.png)
 ![](https://github.com/dborozdin/maintenanceTrainer/blob/main/app_demo2.png)
+![](https://github.com/dborozdin/maintenanceTrainer/blob/main/app_demo3.png)
 
 В приложение добавлено короткое демонстрационное видео, призванное показать заказчику работу приложения "онлайн" на симуляторе Андроид устройства (а также если под рукой нет похожего автомобиля той же марки)
 ![](https://github.com/dborozdin/maintenanceTrainer/blob/main/demo_video_capture.png)
